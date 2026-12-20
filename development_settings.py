@@ -21,7 +21,11 @@ INYOKA_USE_AKISMET = False
 # Language code
 LANGUAGE_CODE = 'de-DE'
 
-EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+MAILERS = {
+    "default": {
+        "BACKEND": "django.core.mail.backends.console.EmailBackend",
+    },
+}
 
 # disable sentry
 sentry_sdk.init()

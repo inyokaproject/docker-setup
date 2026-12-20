@@ -34,14 +34,14 @@ git clone git@github.com:inyokaproject/theme-example.git ./theme
 Review configuration files
 --------------------------
 
-Inyoka uses multiple components like a postgreSQL database or a cache.
+Inyoka uses multiple components like a PostgreSQL database or a cache.
 
 Especially for production environments, review the prepared configuration files, if everything fits your needs.
 Some examples:
  - Whether the maximum redis cache sizes fits to the server's amount of RAM.
  - Whether memory settings of postgreSQL fit to the server's amount of RAM.
  - In `production_settings.py`
-   - `EMAIL_HOST` points to the right host, if you want to send mails.
+   - `options` in `MAILERS` points to the right host, if you want to send mails.
    - Your preferred language is the default.
    - ...
 

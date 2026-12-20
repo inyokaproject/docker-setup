@@ -52,7 +52,7 @@ ALLOWED_HOSTS = [SESSION_COOKIE_DOMAIN, 'localhost']
 
 # Mail Setup
 SERVER_EMAIL = f'server-{socket.gethostname().split('.')[0]}@{BASE_DOMAIN_NAME}'
-EMAIL_HOST = 'mail.localhost'
+EMAIL_HOST = 'mail.localhost' # TODO
 DEFAULT_EMAIL_FROM = '@'.join(['no-reply', BASE_DOMAIN_NAME])
 EMAIL_SUBJECT_PREFIX = f'{BASE_DOMAIN_NAME}: '
 INYOKA_SYSTEM_USER_EMAIL = '@'.join(['system', BASE_DOMAIN_NAME])
