@@ -50,6 +50,7 @@ MEDIA_URL = f'{INYOKA_URI_SCHEME}://{{ config "inyoka-media-domain" }}/'
 STATIC_URL = f'{INYOKA_URI_SCHEME}://{{ config "inyoka-static-domain" }}/'
 ALLOWED_HOSTS = [SESSION_COOKIE_DOMAIN, 'localhost']
 CSRF_TRUSTED_ORIGINS = [f'{INYOKA_URI_SCHEME}://{subdomain}.{BASE_DOMAIN_NAME}' for subdomain in ('planet','ikhaya','wiki','paste','forum')]
+CSRF_COOKIE_DOMAIN = SESSION_COOKIE_DOMAIN
 
 # Mail Setup
 SERVER_EMAIL = f'server-{socket.gethostname().split('.')[0]}@{BASE_DOMAIN_NAME}'
