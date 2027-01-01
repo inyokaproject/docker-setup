@@ -49,6 +49,7 @@ SESSION_COOKIE_DOMAIN = f'.{BASE_DOMAIN_NAME}'
 MEDIA_URL = f'{INYOKA_URI_SCHEME}://{{ config "inyoka-media-domain" }}/'
 STATIC_URL = f'{INYOKA_URI_SCHEME}://{{ config "inyoka-static-domain" }}/'
 ALLOWED_HOSTS = [SESSION_COOKIE_DOMAIN, 'localhost']
+CSRF_TRUSTED_ORIGINS = [f'{INYOKA_URI_SCHEME}://{subdomain}.{BASE_DOMAIN_NAME}' for subdomain in ('planet','ikhaya','wiki','paste','forum')]
 
 # Mail Setup
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
